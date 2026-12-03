@@ -1,6 +1,5 @@
-
-streamlit>=1.40.0
-pandas>=2.2.0
-numpy>=1.26.0
-plotly>=5.24.0
-
+import streamlit as st
+import pandas as pd
+import numpy as np
+import plotly.express as px
+import plotly.graph_objects as go
